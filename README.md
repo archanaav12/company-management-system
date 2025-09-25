@@ -1,2 +1,16 @@
-# company-management-system
-Company Management System – A web-based platform to manage employees, departments, projects, and payroll. Provides secure role-based access for Admin, HR, and Employees. Features include employee records, project tracking, salary management, and report generation with an easy-to-use interface.
+# Company Management System
+
+A web-based application designed to manage and streamline company operations including employee management, departments, projects, and payroll.  
+
+## Features
+- Employee and department management  
+- Project and task assignment tracking  
+- Payroll and salary management  
+- Admin dashboard with analytics  
+- Secure login and role-based access  
+- Reports generation  
+
+## Tech Stack
+- Backend: Django / Flask, Python  
+- Frontend: HTML, CSS, Bootstrap / React  
+- Database: SQLite / MySQL / PostgreSQL 
